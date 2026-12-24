@@ -7,12 +7,13 @@
 
   <style>
     body { margin: 0; overflow: hidden; width: 100vw; height: 100vh; }
-    model-viewer { width: 100%; height: 50%; }
+    model-viewer { width: 100%; height: 100%; }
   </style>
 </head>
 <body>
 
 <model-viewer 
+    id="paused-change"
     src="spider1.glb" 
     ar 
     ar-modes="webxr scene-viewer quick-look" 
@@ -22,7 +23,7 @@
     autoplay> 
 </model-viewer>
 
-<!-- <script>
+<script>
     (() => {
     const modelViewer = document.querySelector('#paused-change');
     console.log(modelViewer.availableAnimations);
@@ -32,7 +33,7 @@
         'die_02' : 'idle_01';
     }, 3000.0);
     })();
-</script> -->
+</script>
 
 
 </body>
