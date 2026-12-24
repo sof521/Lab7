@@ -3,11 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <title>3D Модель</title>
-  <script type="module" src="https://jsdelivr.net"></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
 
   <style>
-    body { margin: 0; overflow: hidden; width: 100vw; height: 100vh; }
-    model-viewer { width: 100%; height: 50%; }
+    body { 
+      margin: 0; 
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f5f3ef;
+    }
+    model-viewer { 
+      width: 100%; 
+      height: 500px; 
+      background-color: #ffffff;
+    }
   </style>
 </head>
 <body>
@@ -15,8 +24,10 @@
 <model-viewer 
     <!-- id="paused-change" -->
     src="spider1.glb" 
-    ar ar-modes="webxr scene-viewer quick-look" 
-    camera-controls tone-mapping="neutral" 
+    ar 
+    ar-modes="webxr scene-viewer quick-look" 
+    camera-controls 
+    tone-mapping="neutral" 
     shadow-intensity="1" 
     autoplay> 
 </model-viewer>
