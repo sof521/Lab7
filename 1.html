@@ -30,7 +30,7 @@
     camera-controls tone-mapping="neutral" 
     poster="poster.webp" 
     shadow-intensity="1.27" 
-    autoplay shadow-softness="0.51" 
+    shadow-softness="0.51" 
     exposure="1.07" 
     autoplay> 
 </model-viewer>
@@ -41,8 +41,8 @@
     console.log(modelViewer.availableAnimations);
 
     self.setInterval(() => {
-        modelViewer.animationName = modelViewer.animationName === 'rig|rig|idle_01' ?
-        'rig|rig|die_02' : 'rig|rig|idle_01';
+        modelViewer.animationName = modelViewer.animationName === 'idle_01' ?
+        'die_02' : 'idle_01';
     }, 3000.0);
     })();
 </script>
