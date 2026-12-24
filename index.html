@@ -2,18 +2,12 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <script type="module" src="https://googleapis.com"></script>
+  <title>3D Модель</title>
+  <script type="module" src="https://jsdelivr.net"></script>
+
   <style>
-    body {
-      margin: 0;
-      width: 100vw;
-      height: 100vh;
-    }
-    /* Без явного указания высоты model-viewer схлопнется в 0px и не будет виден */
-    model-viewer {
-      width: 100%;
-      height: 100%;
-    }
+    body { margin: 0; overflow: hidden; width: 100vw; height: 100vh; }
+    model-viewer { width: 100%; height: 50%; }
   </style>
 </head>
 <body>
